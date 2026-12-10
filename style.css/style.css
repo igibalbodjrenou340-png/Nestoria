@@ -1,0 +1,1304 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 40px;
+}
+
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo-container  .fa-regular{
+    font-size: 40px;
+    height: 45px;
+    color: rgb(3, 3, 71);
+}
+
+.header-icons{
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+.bouton-header{
+    padding: 8px 15px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    background-color: rgb(3, 3, 71);
+    color: white;
+}
+
+.logo-container{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.header-icons .fa-regular{
+    font-size: 25px;
+}
+
+ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+}
+
+a{
+    text-decoration: none;
+    font-size: 20px;
+    color: black;
+}
+
+li a:hover{
+    text-decoration: underline;
+    text-underline-offset: 7px;
+    text-decoration-color: rgb(3, 3, 71);
+    text-decoration-thickness: 3px;
+    color: blue;
+}
+
+nav{
+    width:50%;
+}
+
+h1{
+    width: 60%;
+    font-size: 70px;
+}
+
+.home-color{
+    color: rgb(3, 3, 71);
+}
+
+.home-haut-gauche{
+    padding: 2px 5px;
+    border-radius: 30px;
+    display: flex;
+    width: 15%;
+    gap: 5px;
+    background-color: white;
+    backdrop-filter: blur(-10px);
+    color: rgb(3, 3, 71);
+}
+
+.home-haut-droit{
+    width: 15%;
+    text-align: right;
+    padding: 5px 10px;
+    border-radius: 30px;
+    position: relative;
+    left: 80%;
+    background-color: azure;
+}
+
+.home-paragraphe{
+    width: 40%;
+    font-size: 30px;
+    margin-bottom: 40px;
+}
+
+p i{
+    color: blue;
+}
+
+.home{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 15px 40px;
+    background:url(../Image/accueil.jpg);
+}
+
+.home-menu{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 60%;
+    padding: 5px 20px;
+    border-radius: 30px;
+    background-color: white;
+    margin: 0 auto;
+    margin-top: 30px;
+    box-shadow: 0px 0px 10px rgb(54, 53, 53);
+}
+
+.country{
+    padding: 0px 10px;
+}
+
+.home-logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.home-logo-i{
+    background-color: blue;
+    padding: 5px;
+    border-radius: 50%;
+    backdrop-filter: blur(-5px);
+}
+
+.home-logo i{
+    font-size: 15px;
+    color: white;
+}
+
+.bouton-home{
+    padding: 13px 20px;
+    border-radius: 30px;
+    border: none;
+    cursor: pointer;
+    background-color: rgb(3, 3, 71);
+    color: white;
+    display: flex;
+    gap: 5px;
+}
+
+.bloc-home{
+    display: flex;
+    height: 10vh;
+    margin-top: 20px;
+    gap: 20px;
+    margin: 10px 30px;
+}
+
+.house{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding:10px;
+    box-shadow: 0px 0px 7px rgb(121, 121, 124);
+    border-radius: 10px;
+}
+
+.house-i{
+    padding: 10px;
+    font-size: 25px;
+    border-radius: 0px 30px 30px;
+    color: white;
+    background-color: blue;
+}
+
+.millieur{
+    display: flex;
+    padding: 5px 10px;
+    gap: 10px;
+    box-shadow: 0px 0px 7px rgb(165, 163, 163);
+    margin: 30px 20px;
+}
+
+h2{
+    font-size: 50px;
+}
+
+.millieur-gauche{
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    justify-content: center;
+    padding: 0px 5px;
+}
+
+.millieur-paragraphe{
+    text-align: justify;
+}
+
+.bouton-millieur{
+    padding: 8px 15px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    background-color: rgb(3, 3, 71);
+    color: white;
+    gap: 10px;
+}
+
+.lien{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.image-droite{
+    width: 60%;
+}
+
+.house-image{
+    width: 100%;
+    border-radius: 10px;
+    animation: bloc 3s ease-in-out infinite;
+}
+
+.millieur-color{
+    color: rgb(201, 124, 96);
+}
+
+@keyframes bloc {
+    0%{
+        transform: translateY(0px);
+    }
+    50%{
+        transform: translateY(-3px);
+    }
+} 
+
+.carte{
+    display: flex;
+    gap: 20px;
+    height: 60vh;
+    margin: 20px;
+}
+
+.image-carte{
+    height:100%;
+    width: 100%;
+}
+
+.bloc-carte{
+    border: 2px solid rgb(122, 120, 120);
+    width: 100%;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    box-shadow: 0px 0px 7px rgb(165, 163, 163);
+    transition: all 0.3s ease-out;
+}
+
+.bloc-carte:hover{
+    transform: translateY(-5px);
+}
+
+.image-bloc{
+    height: 70%;
+    width: 100%;
+}
+
+.bouton-carte{
+    padding: 8px 15px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    background-color: rgb(3, 3, 71);
+    color: white;
+    gap: 10px;
+}
+
+.espace{
+    padding: 0px 5px;
+}
+
+.espace-bouton{
+    display: flex;
+    justify-content: space-around;
+}
+
+.section-carte{
+    width: 95%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.section-bas{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    margin: 10px 20px;
+}
+
+.how-1{
+    text-align: center;
+}
+
+.how{
+    color: blue;
+}
+
+.find{
+    font-weight: bold;
+    font-size: 40px;
+}
+
+.bloc2{
+    display: flex;
+    gap: 20px;
+    margin: 5px;
+}
+
+.bloc2-carte{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0px 0px 7px rgb(121, 121, 124);
+    border-radius: 10px;
+    padding: 5px;
+}
+
+.bloc2-carte-i{
+    padding: 10px;
+    border-radius: 50%;
+    background-color: rgb(15, 15, 207);
+    color: white;
+    box-shadow: 0px 0px 4px rgb(15, 15, 207);
+}
+
+footer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px 20px;
+    margin: 10px 20px;
+    background: url(../Image/accueil.jpg);
+    border-radius: 10px;
+    color: white;
+}
+
+.footer-bas{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 70%;
+    font-size: 20px;
+}
+
+.bouton-footer{
+    font-weight: bold;
+    padding: 8px 15px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    background-color: white;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+@media (width:1083px) {
+    .home-haut-gauche{
+        width: 19%;
+    }
+
+    .home-haut-droit{
+        font-size: 12px;
+    }
+
+    h1{
+        font-size: 60px;
+    }
+
+    .home-paragraphe{
+        width: 45%;
+        font-size: 28px;
+    }
+
+    .home-menu{
+        font-size: 15px;
+    }
+
+    .house{
+        font-size: 15px;
+    }
+
+    .millieur{
+        align-items: center;
+        padding: 15px;
+    }
+}
+
+@media (width:1067px) {
+    .home-haut-gauche{
+        width: 19%;
+    }
+
+    .home-haut-droit{
+        font-size: 12px;
+    }
+
+    h1{
+        font-size: 60px;
+    }
+
+    .home-paragraphe{
+        width: 45%;
+        font-size: 28px;
+    }
+
+    .home-menu{
+        font-size: 15px;
+    }
+
+    .house{
+        font-size: 15px;
+    }
+
+    .millieur{
+        align-items: center;
+        padding: 15px;
+    }
+}
+
+@media (width:960px) {
+    .home-haut-gauche{
+        width: 22%;
+    }
+
+    .home-haut-droit{
+        font-size: 10px;
+    }
+
+    h1{
+        font-size: 60px;
+        width: 100%;
+    }
+
+    .home-paragraphe{
+        width: 45%;
+        font-size: 28px;
+    }
+
+    .home-menu{
+        font-size: 20px;
+        width: 100%;
+
+    }
+
+    .house{
+        font-size: 20px;
+    }
+
+    .millieur{
+        align-items: center;
+        padding: 15px;
+    }
+
+    .carte{
+        display: flex;
+        flex-direction: column;
+        height: 30%;
+        font-size: 30px;
+    }
+
+    .bouton-carte{
+        font-size: 30px;
+        margin-bottom: 10px;
+        padding: 20px 40px;
+        border-radius: 10px;
+    }
+
+    .millieur{
+        font-size: 20px;
+    }
+}
+
+@media (width:1032px) {
+    .home-haut-gauche{
+        width: 19%;
+    }
+
+    .millieur{
+        font-size: 20px;
+    }
+
+    .home-haut-droit{
+        font-size: 12px;
+    }
+
+    h1{
+        font-size: 60px;
+    }
+
+    .home-paragraphe{
+        width: 45%;
+        font-size: 28px;
+    }
+
+    .home-menu{
+        font-size: 15px;
+        width: 100%;
+    }
+
+    .house{
+        font-size: 15px;
+    }
+
+    .millieur{
+        align-items: center;
+        padding: 15px;
+    }
+
+    .carte{
+        display: flex;
+        flex-direction: column;
+        height: 30%;
+        font-size: 30px;
+    }
+
+    .bouton-carte{
+        font-size: 30px;
+        margin-bottom: 10px;
+        padding: 20px 40px;
+        border-radius: 10px;
+    }
+}
+
+@media (width:768px) {
+    .home-haut-gauche{
+        width: 28%;
+    }
+
+    .millieur{
+        font-size: 15px;
+    }
+
+    .home-haut-droit{
+        font-size: 10px;
+    }
+
+    h1{
+        font-size: 60px;
+    }
+
+    .home-paragraphe{
+        width: 45%;
+        font-size: 28px;
+    }
+
+    .home-menu{
+        font-size: 15px;
+        width: 100%;
+    }
+
+    .house{
+        font-size: 12px;
+    }
+
+    nav{
+        width: 50%;
+    }
+
+    li a{
+        font-size: 12px;
+    }
+
+    .millieur{
+        align-items: center;
+        padding: 15px;
+    }
+
+    .carte{
+        display: flex;
+        flex-direction: column;
+        height: 30%;
+        font-size: 30px;
+    }
+
+    .bouton-carte{
+        font-size: 30px;
+        margin-bottom: 10px;
+        padding: 20px 40px;
+        border-radius: 10px;
+    }
+}
+@media (width:375px) {
+     .logo{
+        font-size: 15px;
+    }
+
+    .logo-container  .fa-regular{
+        font-size: 20px;
+        align-items: center;
+        padding-top: 10px;
+    }
+
+    li a{
+        display: none;   
+    }
+
+    .home-haut-gauche{
+        width: 65%;
+    }
+
+    .millieur{
+        font-size: 6px;
+    }
+
+    .bloc2-carte{
+        font-size: 5px;
+    }
+
+    .footer-bas{
+        font-size: 5px;
+    }
+
+    .bouton-footer{
+        font-size: 7px;
+    }
+
+    .bouton-millieur{
+        font-size: 10px;
+    }
+
+    h2{
+        font-size: 10px;
+    }
+
+    .home-haut-droit{
+        font-size: 10px;
+        width: 40%;
+        position: relative;
+        left: 69%;
+    }
+
+    h1{
+        font-size: 30px;
+        width: 100%;
+    }
+
+    .home-paragraphe{
+        width: 100%;
+        font-size: 20px;
+    }
+
+    .home-menu{
+        font-size: 5px;
+        width: 100%;
+    }
+
+    .home-logo i{
+        font-size: 10px;
+    }
+
+    .bouton-home{
+        font-size: 7px;
+        padding: 8px;
+    }
+
+    .house{
+        font-size: 5px;
+    }
+
+    .house i{
+        font-size: 10px;
+    }
+
+    .house-i{
+        padding: 2px;
+    }
+
+    nav{
+        width: 50%;
+    }
+
+    li a{
+        font-size: 12px;
+    }
+
+    .millieur{
+        align-items: center;
+        padding: 15px;
+    }
+
+    .carte{
+        display: flex;
+        flex-direction: column;
+        height: 30%;
+        font-size: 30px;
+    }
+
+    .bouton-carte{
+        font-size: 30px;
+        margin-bottom: 10px;
+        padding: 20px 40px;
+        border-radius: 10px;
+    }
+}
+
+@media (width:393px) {
+     .logo{
+        font-size: 15px;
+    }
+
+    .logo-container  .fa-regular{
+        font-size: 20px;
+        align-items: center;
+        padding-top: 10px;
+    }
+
+    li a{
+        display: none;   
+    }
+
+    .home-haut-gauche{
+        width: 65%;
+    }
+
+    .millieur{
+        font-size: 6px;
+    }
+
+    .bloc2-carte{
+        font-size: 5px;
+    }
+
+    .footer-bas{
+        font-size: 5px;
+    }
+
+    .bouton-footer{
+        font-size: 7px;
+    }
+
+    .bouton-millieur{
+        font-size: 10px;
+    }
+
+    h2{
+        font-size: 10px;
+    }
+
+    .home-haut-droit{
+        font-size: 10px;
+        width: 40%;
+        position: relative;
+        left: 69%;
+    }
+
+    h1{
+        font-size: 30px;
+        width: 100%;
+    }
+
+    .home-paragraphe{
+        width: 100%;
+        font-size: 20px;
+    }
+
+    .home-menu{
+        font-size: 5px;
+        width: 100%;
+    }
+
+    .home-logo i{
+        font-size: 10px;
+    }
+
+    .bouton-home{
+        font-size: 7px;
+        padding: 8px;
+    }
+
+    .house{
+        font-size: 5px;
+    }
+
+    .house i{
+        font-size: 10px;
+    }
+
+    .house-i{
+        padding: 2px;
+    }
+
+    nav{
+        width: 50%;
+    }
+
+    li a{
+        font-size: 12px;
+    }
+
+    .millieur{
+        align-items: center;
+        padding: 15px;
+    }
+
+    .carte{
+        display: flex;
+        flex-direction: column;
+        height: 30%;
+        font-size: 30px;
+    }
+
+    .bouton-carte{
+        font-size: 30px;
+        margin-bottom: 10px;
+        padding: 20px 40px;
+        border-radius: 10px;
+    }
+}
+
+@media (width:440px) {
+     .logo{
+        font-size: 15px;
+    }
+
+    .logo-container  .fa-regular{
+        font-size: 20px;
+        align-items: center;
+        padding-top: 10px;
+    }
+
+    li a{
+        display: none;   
+    }
+
+    .home-haut-gauche{
+        width: 65%;
+    }
+
+    .millieur{
+        font-size: 6px;
+    }
+
+    .bloc2-carte{
+        font-size: 5px;
+    }
+
+    .footer-bas{
+        font-size: 5px;
+    }
+
+    .bouton-footer{
+        font-size: 7px;
+    }
+
+    .bouton-millieur{
+        font-size: 10px;
+    }
+
+    h2{
+        font-size: 10px;
+    }
+
+    .home-haut-droit{
+        font-size: 10px;
+        width: 40%;
+        position: relative;
+        left: 69%;
+    }
+
+    h1{
+        font-size: 30px;
+        width: 100%;
+    }
+
+    .home-paragraphe{
+        width: 100%;
+        font-size: 20px;
+    }
+
+    .home-menu{
+        font-size: 5px;
+        width: 100%;
+    }
+
+    .home-logo i{
+        font-size: 10px;
+    }
+
+    .bouton-home{
+        font-size: 7px;
+        padding: 8px;
+    }
+
+    .house{
+        font-size: 5px;
+    }
+
+    .house i{
+        font-size: 10px;
+    }
+
+    .house-i{
+        padding: 2px;
+    }
+
+    nav{
+        width: 50%;
+    }
+
+    li a{
+        font-size: 12px;
+    }
+
+    .millieur{
+        align-items: center;
+        padding: 15px;
+    }
+
+    .carte{
+        display: flex;
+        flex-direction: column;
+        height: 30%;
+        font-size: 30px;
+    }
+
+    .bouton-carte{
+        font-size: 30px;
+        margin-bottom: 10px;
+        padding: 20px 40px;
+        border-radius: 10px;
+    }
+}
+
+@media (width:412px) {
+     .logo{
+        font-size: 15px;
+    }
+
+    .logo-container  .fa-regular{
+        font-size: 20px;
+        align-items: center;
+        padding-top: 10px;
+    }
+
+    li a{
+        display: none;   
+    }
+
+    .home-haut-gauche{
+        width: 65%;
+    }
+
+    .millieur{
+        font-size: 6px;
+    }
+
+    .bloc2-carte{
+        font-size: 5px;
+    }
+
+    .footer-bas{
+        font-size: 5px;
+    }
+
+    .bouton-footer{
+        font-size: 7px;
+    }
+
+    .bouton-millieur{
+        font-size: 10px;
+    }
+
+    h2{
+        font-size: 10px;
+    }
+
+    .home-haut-droit{
+        font-size: 10px;
+        width: 40%;
+        position: relative;
+        left: 69%;
+    }
+
+    h1{
+        font-size: 30px;
+        width: 100%;
+    }
+
+    .home-paragraphe{
+        width: 100%;
+        font-size: 20px;
+    }
+
+    .home-menu{
+        font-size: 5px;
+        width: 100%;
+    }
+
+    .home-logo i{
+        font-size: 10px;
+    }
+
+    .bouton-home{
+        font-size: 7px;
+        padding: 8px;
+    }
+
+    .house{
+        font-size: 5px;
+    }
+
+    .house i{
+        font-size: 10px;
+    }
+
+    .house-i{
+        padding: 2px;
+    }
+
+    nav{
+        width: 50%;
+    }
+
+    li a{
+        font-size: 12px;
+    }
+
+    .millieur{
+        align-items: center;
+        padding: 15px;
+    }
+
+    .carte{
+        display: flex;
+        flex-direction: column;
+        height: 30%;
+        font-size: 30px;
+    }
+
+    .bouton-carte{
+        font-size: 30px;
+        margin-bottom: 10px;
+        padding: 20px 40px;
+        border-radius: 10px;
+    }
+}
+
+@media (width:427px) {
+     .logo{
+        font-size: 15px;
+    }
+
+    .logo-container  .fa-regular{
+        font-size: 20px;
+        align-items: center;
+        padding-top: 10px;
+    }
+
+    li a{
+        display: none;   
+    }
+
+    .home-haut-gauche{
+        width: 65%;
+    }
+
+    .millieur{
+        font-size: 6px;
+    }
+
+    .bloc2-carte{
+        font-size: 5px;
+    }
+
+    .footer-bas{
+        font-size: 5px;
+    }
+
+    .bouton-footer{
+        font-size: 7px;
+    }
+
+    .bouton-millieur{
+        font-size: 10px;
+    }
+
+    h2{
+        font-size: 10px;
+    }
+
+    .home-haut-droit{
+        font-size: 10px;
+        width: 40%;
+        position: relative;
+        left: 69%;
+    }
+
+    h1{
+        font-size: 30px;
+        width: 100%;
+    }
+
+    .home-paragraphe{
+        width: 100%;
+        font-size: 20px;
+    }
+
+    .home-menu{
+        font-size: 5px;
+        width: 100%;
+    }
+
+    .home-logo i{
+        font-size: 10px;
+    }
+
+    .bouton-home{
+        font-size: 7px;
+        padding: 8px;
+    }
+
+    .house{
+        font-size: 5px;
+    }
+
+    .house i{
+        font-size: 10px;
+    }
+
+    .house-i{
+        padding: 2px;
+    }
+
+    nav{
+        width: 50%;
+    }
+
+    li a{
+        font-size: 12px;
+    }
+
+    .millieur{
+        align-items: center;
+        padding: 15px;
+    }
+
+    .carte{
+        display: flex;
+        flex-direction: column;
+        height: 30%;
+        font-size: 30px;
+    }
+
+    .bouton-carte{
+        font-size: 30px;
+        margin-bottom: 10px;
+        padding: 20px 40px;
+        border-radius: 10px;
+    }
+}
+
+@media (width:360px) {
+     .logo{
+        font-size: 15px;
+    }
+
+    .logo-container  .fa-regular{
+        font-size: 20px;
+        align-items: center;
+        padding-top: 10px;
+    }
+
+    .bouton-header{
+        font-size: 7px;
+    }
+
+    li a{
+        display: none;   
+    }
+
+    .home-haut-gauche{
+        width: 65%;
+    }
+
+    .millieur{
+        font-size: 6px;
+    }
+
+    .bloc2-carte{
+        font-size: 5px;
+    }
+
+    .footer-bas{
+        font-size: 5px;
+    }
+
+    .bouton-footer{
+        font-size: 7px;
+    }
+
+    .bouton-millieur{
+        font-size: 10px;
+    }
+
+    h2{
+        font-size: 10px;
+    }
+
+    .home-haut-droit{
+        font-size: 10px;
+        width: 40%;
+        position: relative;
+        left: 69%;
+    }
+
+    h1{
+        font-size: 30px;
+        width: 100%;
+    }
+
+    .home-paragraphe{
+        width: 100%;
+        font-size: 20px;
+    }
+
+    .home-menu{
+        font-size: 5px;
+        width: 100%;
+    }
+
+    .home-logo i{
+        font-size: 10px;
+    }
+
+    .bouton-home{
+        font-size: 7px;
+        padding: 8px;
+    }
+
+    .house{
+        font-size: 5px;
+    }
+
+    .house i{
+        font-size: 10px;
+    }
+
+    .house-i{
+        padding: 2px;
+    }
+
+    nav{
+        width: 50%;
+    }
+
+    li a{
+        font-size: 12px;
+    }
+
+    .millieur{
+        align-items: center;
+        padding: 15px;
+    }
+
+    .carte{
+        display: flex;
+        flex-direction: column;
+        height: 30%;
+        font-size: 30px;
+    }
+
+    .bouton-carte{
+        font-size: 30px;
+        margin-bottom: 10px;
+        padding: 20px 40px;
+        border-radius: 10px;
+    }
+}
