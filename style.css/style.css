@@ -247,15 +247,6 @@ h2{
     color: rgb(201, 124, 96);
 }
 
-@keyframes bloc {
-    0%{
-        transform: translateY(0px);
-    }
-    50%{
-        transform: translateY(-3px);
-    }
-} 
-
 .carte{
     display: flex;
     gap: 20px;
